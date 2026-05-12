@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+# Zephyr module manifest for alp-zephyr-modules.
+#
+# Registers the boards/ subdirectory as a Zephyr BOARD_ROOT so a
+# consumer that imports this module (via west.yml project entry
+# or EXTRA_ZEPHYR_MODULES) can resolve `west build -b alp_e1m_evk_*`
+# targets once the matching board files land.
+#
+# See: https://docs.zephyrproject.org/3.7.0/develop/modules.html
+name: alp-zephyr-modules
+build:
+  settings:
+    board_root: .

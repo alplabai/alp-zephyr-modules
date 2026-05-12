@@ -53,3 +53,29 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Build artefacts
+build/
+twister-out/
+twister.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (helper scripts, if any land later)
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local west workspace (a consumer might clone this repo as the
+# workspace topdir during board development)
+.west/
+modules/
+zephyrproject/
